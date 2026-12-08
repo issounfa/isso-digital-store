@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IssoDigitalgoods | Premium Digital Store</title>
+
+<meta name="description" content="Discover premium digital planners, printable templates, creative designs and digital resources at IssoDigitalgoods.">
+
+<meta name="keywords" content="digital products, digital planners, printable templates, business templates, digital downloads">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #171717;
+}
+
+header {
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #c69a50;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 570px;
+  background: #171717;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.label {
+  color: #d8b36b;
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 75px);
+  line-height: 1.12;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #d8b36b;
+}
+
+.hero p {
+  color: #c7c7c7;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto 35px;
+}
+
+.button {
+  display: inline-block;
+  padding: 16px 35px;
+  background: #d1aa68;
+  color: #171717;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 1px;
+  border-radius: 3px;
+  transition: .3s;
+}
+
+.button:hover {
+  background: white;
+}
+
+section {
+  padding: 85px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading small {
+  color: #b58b47;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.category {
+  background: #f7f5f0;
+  padding: 45px 25px;
+  text-align: center;
+  border: 1px solid #eee;
+  transition: .3s;
+}
+
+.category:hover {
+  transform: translateY(-7px);
+}
+
+.category .icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.category h3 {
+  margin-bottom: 12px;
+}
+
+.category p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.collection {
+  background: #f8f7f4;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product {
+  background: white;
+  border: 1px solid #e9e9e9;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product-image {
+  height: 230px;
+  background: #ece8df;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 65px;
+}
+
+.product-info {
+  padding: 25px;
+}
+
+.product-info h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.product-info p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.product-info a {
+  color: #a77a32;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.about {
+  max-width: 750px;
+  margin: auto;
+  text-align: center;
+}
+
+.about p {
+  color: #666;
+  line-height: 2;
+}
+
+.contact {
+  background: #171717;
+  color: white;
+  text-align: center;
+}
+
+.contact p {
+  color: #ccc;
+  margin: 20px 0 30px;
+}
+
+footer {
+  background: #101010;
+  color: #aaa;
+  padding: 35px 15px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 2;
+}
+
+footer span {
+  color: #d1aa68;
+}
+
+@media(max-width: 750px) {
+
+  header {
+    height: auto;
+    padding: 25px 15px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .categories,
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 490px;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">
+    ISSO<span>DIGITALGOODS</span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+  </nav>
+
+</header>
+
+<main>
+
+<div class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="label">
+      THE WORLD OF DIGITAL CREATIVITY
+    </div>
+
+    <h1>
+      Discover Your Next<br>
+      <span>Digital Essential.</span>
+    </h1>
+
+    <p>
+      Explore premium digital products,
+      creative templates and printable designs
+      made to inspire your everyday life.
+    </p>
+
+    <a class="button"
+       href="https://www.etsy.com/shop/IssoDigitalgoods"
+       target="_blank">
+       EXPLORE THE COLLECTION
+    </a>
+
+  </div>
+
+</div>
+
+<section id="categories">
+
+  <div class="section-heading">
+
+    <small>WHAT WE OFFER</small>
+
+    <h2>Explore Our Categories</h2>
+
+    <p>
+      Everything you need to create, organize and grow.
+    </p>
+
+  </div>
+
+  <div class="categories">
+
+    <div class="category">
+      <div class="icon">📓</div>
+      <h3>Digital Planners</h3>
+      <p>
+        Organize your goals, schedule and everyday life.
+      </p>
+    </div>
+
+    <div class="category">
+      <div class="icon">💼</div>
+      <h3>Business Templates</h3>
+      <p>
+        Professional resources for entrepreneurs.
+      </p>
+    </div>
+
+    <div class="category">
+      <div class="icon">🎨</div>
+      <h3>Creative Designs</h3>
+      <p>
+        Unique designs and printable digital artwork.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="collection" id="collection">
+
+  <div class="section-heading">
+
+    <small>OUR SELECTION</small>
+
+    <h2>Featured Collection</h2>
+
+    <p>
+      Discover digital products designed for you.
+    </p>
+
+  </div>
+
+  <div class="products">
+
+    <div class="product">
+
+      <div class="product-image">📅</div>
+
+      <div class="product-info">
+
+        <h3>2027 Life Planner</h3>
+
+        <p>
+          Organize your year and achieve your goals.
+        </p>
+
+        <a href="https://www.etsy.com/shop/IssoDigitalgoods"
+           target="_blank">
+          DISCOVER PRODUCT →
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="product">
+
+      <div class="product-image">📊</div>
+
+      <div class="product-info">
+
+        <h3>Business Planner</h3>
+
+        <p>
+          Smart planning tools for growing businesses.
+        </p>
+
+        <a href="https://www.etsy.com/shop/IssoDigitalgoods"
+           target="_blank">
+          DISCOVER PRODUCT →
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="product">
+
+      <div class="product-image">✨</div>
+
+      <div class="product-info">
+
+        <h3>Premium Digital Designs</h3>
+
+        <p>
+          Creative printable designs for every occasion.
+        </p>
+
+        <a href="https://www.etsy.com/shop/IssoDigitalgoods"
+           target="_blank">
+          DISCOVER PRODUCT →
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="about">
+
+  <div class="section-heading">
+
+    <small>OUR STORY</small>
+
+    <h2>About IssoDigitalgoods</h2>
+
+  </div>
+
+  <div class="about">
+
+    <p>
+      IssoDigitalgoods is a digital creative brand
+      dedicated to providing inspiring, practical
+      and high-quality digital products.
+
+      From planners and business resources to
+      creative printable designs, our mission is
+      to make digital creativity accessible to everyone.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="contact">
+
+  <h2>Ready to Explore?</h2>
+
+  <p>
+    Discover our latest digital creations on Etsy.
+  </p>
+
+  <a class="button"
+     href="https://www.etsy.com/shop/IssoDigitalgoods"
+     target="_blank">
+     VISIT OUR ETSY STORE
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="logo">
+    ISSO<span>DIGITALGOODS</span>
+  </div>
+
+  <p>
+    Premium Digital Products & Creative Solutions
+  </p>
+
+  <p>
+    © 2026 IssoDigitalgoods. All Rights Reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>
